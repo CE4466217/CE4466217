@@ -29,4 +29,4 @@ gates, audit trails, and hard stop rules built in from day one.
 ## Stack
 
 `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `Redis` `Celery`
-`Docker` `LLM Agents` `Workflow Automation`光
+`Docker` `LLM Agents` `Workflow Automation`
